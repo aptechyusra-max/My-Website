@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - BloomHouse</title>
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div id="header"></div>
+    <div class="container-fluid">
+         <!-- Page Heading -->
+        <div class="row">
+            <div class="col-lg-12 mt-5 text-center">
+                <h2 class="text-pink">Frequently Asked Questions 🌸</h2>
+                <p class="text-muted">All your flower queries answered at BloomHouse!</p>
+            </div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-lg-8">
+                <div class="accordion" id="faqAccordion">
+                    <!-- FAQ Item 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq1">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                How should I care for roses at home?
+                            </button>
+                        </h2>
+                        <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Roses need at least 6 hours of sunlight, regular watering, and pruning of dead stems. Keep them in well-draining soil and fertilize during the growing season.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                What flowers last the longest in a vase?
+                            </button>
+                        </h2>
+                        <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Lilies, orchids, and chrysanthemums are known for their long vase life. Make sure to change the water every 2-3 days and trim stems at an angle.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                Can I plant sunflowers indoors?
+                            </button>
+                        </h2>
+                        <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Sunflowers prefer full sunlight, so indoor planting is only suitable near a sunny window. Choose dwarf varieties for better indoor growth.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 4 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                                How often should I water orchids?
+                            </button>
+                        </h2>
+                        <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Water orchids once a week, allowing the roots to dry slightly between waterings. Avoid overwatering to prevent root rot.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 5 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
+                                Which flowers are best for gifting?
+                            </button>
+                        </h2>
+                        <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Roses, lilies, tulips, and orchids are popular gifting flowers. Choose colors and arrangements based on the occasion and recipient’s preference.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 6 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq6">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6">
+                                How can I prevent pests on my flowers?
+                            </button>
+                        </h2>
+                        <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Use natural insect repellents like neem oil or introduce beneficial insects. Keep plants clean and remove dead leaves to reduce pest issues.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 7 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq7">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7">
+                                Can I mix different flowers in one vase?
+                            </button>
+                        </h2>
+                        <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! Choose flowers with similar water requirements and trimming needs. Mixing colors and textures can create beautiful arrangements.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><br>
+
+        <!-- Footer -->
+             <div id="footer"></div>
+      <script src="JS/jquery-3.7.1.js"></script>
+    <script src="JS/bootstrap.bundle.js"></script>
+          <script>
+           $(document).ready(function(){
+            $("#header").load("header.html");
+               $("#footer").load("footer.html");
+        });
+     </script>
+</body>
+</html>
